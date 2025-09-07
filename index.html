@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>تماس مستقیم</title>
+  <meta name="description" content="صفحه تماس مستقیم" />
+  <style>
+    body { font-family: sans-serif; background:#fafafa; color:#222; margin:0; padding:0; }
+    .container { max-width:640px; margin:auto; padding:24px; }
+    .card { background:#fff; border-radius:16px; padding:24px; box-shadow:0 10px 30px rgba(0,0,0,.08); }
+    header { text-align:center; }
+    .phone { direction:ltr; font-family:monospace; margin:8px auto; display:inline-block; padding:6px 10px; background:#f0f0f0; border-radius:8px; }
+    .buttons { display:grid; gap:12px; margin-top:16px; }
+    .btn { display:flex; justify-content:center; align-items:center; padding:14px; border-radius:12px; text-decoration:none; font-weight:bold; color:#fff; }
+    .call { background:#2d8fdd; }
+    .wa { background:#25D366; }
+    .copy { background:#999; cursor:pointer; }
+    .vcf { background:#555; }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="card">
+    <header>
+      <h1>تماس با من</h1>
+      <div class="phone">+989920820182</div>
+    </header>
+    <div class="buttons">
+      <a class="btn call" href="tel:+989920820182">📞 تماس تلفنی</a>
+      <a class="btn wa" href="https://wa.me/989920820182" target="_blank">💬 واتساپ</a>
+      <button class="btn copy" onclick="copyNumber()">📋 کپی شماره</button>
+      <a class="btn vcf" href="contact.vcf" download>📇 افزودن به مخاطبین</a>
+    </div>
+  </div>
+</div>
+<script>
+function copyNumber() {
+  navigator.clipboard.writeText("+989920820182");
+  alert("شماره کپی شد: +989920820182");
+}
+</script>
+</body>
+</html>
